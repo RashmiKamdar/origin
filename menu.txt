@@ -1,3 +1,6 @@
-Classic Burger
-French Fries
-Coke
+Classic Burger - 10
+French Fries - 20
+Coke - 5
+
+Tofu Burger - 50
+Vegan Wrap - 30
